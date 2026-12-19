@@ -1,0 +1,1 @@
+{"region":{"code":"CD-IT","name":"Ituri","level":1,"iso3":"COD"},"model_version":"ew-epi-1.0.0","forecasts":{"insufficient":true,"message":"Available observations are insufficient for numerical forecasting.","reason":"latest data are 32 days old (> 28); no current forecast"},"expansion":null}
